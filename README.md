@@ -20,6 +20,3 @@ File used: `india-districts-census-2011.csv`
 - **Old data:** the Census is from 2011. Sanitation coverage and district boundaries have changed since.
 - **District level:** results cannot be applied to individual households.
 - **Simple averages:** state and group averages give small and large districts equal weight.
-
-## How to run
-Put the CSV in the same folder as `sanitation_literacy_project.ipynb`, then choose Restart and Run All.
